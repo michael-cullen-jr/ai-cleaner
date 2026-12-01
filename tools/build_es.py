@@ -45,13 +45,13 @@ out = attr(out, 'aria', 'aria-label')
 
 # ---- Page-level replacements ----
 ES_HEAD = '''<!-- SEO:START -->
-<title>IA Cleaner — Quita metadatos y rastros de IA de fotos, PDF, vídeos y textos</title>
+<title>IA Cleaner — Quita metadatos y rastros de IA de fotos, vídeos, documentos y textos</title>
 <meta name="description" content="Quita, borra o elimina metadatos online gratis: ubicación GPS y EXIF, historial de Photoshop, etiquetas de IA como C2PA, autor de documentos y caracteres ocultos de ChatGPT, en fotos, PDF, vídeos, documentos y textos. Funciona 100 % en tu navegador: no se sube nada.">
 <link rel="canonical" href="https://iacleaner.com/es/">
 <meta property="og:url" content="https://iacleaner.com/es/">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="IA Cleaner — Elimina los datos ocultos de tus archivos">
+<meta property="og:title" content="IA Cleaner — Quita metadatos y rastros de IA de fotos, vídeos, documentos y textos">
 <meta property="og:description" content="Quita la ubicación GPS, los datos EXIF, el autor y las etiquetas de IA de fotos, vídeos, PDF y documentos. Gratis y 100 % privado: todo se procesa en tu navegador.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"IA Cleaner","url":"https://iacleaner.com/es/","inLanguage":"es",
